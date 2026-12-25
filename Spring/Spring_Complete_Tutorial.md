@@ -1641,52 +1641,52 @@ public class HybridConfiguration {
 ```
 ┌─────────────────────────────────────────────┐
 │  1. INSTANTIATION                           │
-│  - Spring calls constructor                │
+│  - Spring calls constructor                 │
 │  - Creates bean instance                    │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  2. POPULATE PROPERTIES                     │
-│  - Setter injection                        │
+│  - Setter injection                         │
 │  - Field injection                          │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  3. SET BEAN NAME & FACTORY                 │
-│  - BeanNameAware.setBeanName()             │
-│  - BeanFactoryAware.setBeanFactory()       │
+│  - BeanNameAware.setBeanName()              │
+│  - BeanFactoryAware.setBeanFactory()        │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  4. PRE-INITIALIZATION (BeanPostProcessor)  │
-│  - postProcessBeforeInitialization()       │
-│  - Proxy creation (for AOP)                │
+│  - postProcessBeforeInitialization()        │
+│  - Proxy creation (for AOP)                 │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  5. INITIALIZATION CALLBACKS                │
-│  - InitializingBean.afterPropertiesSet()   │
-│  - @PostConstruct methods                  │
-│  - init-method from @Bean                  │
+│  - InitializingBean.afterPropertiesSet()    │
+│  - @PostConstruct methods                   │
+│  - init-method from @Bean                   │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  6. POST-INITIALIZATION (BeanPostProcessor) │
-│  - postProcessAfterInitialization()        │
-│  - Final proxy adjustments                 │
+│  - postProcessAfterInitialization()         │
+│  - Final proxy adjustments                  │
 └─────────────────────────────────────────────┘
            ↓
 ┌─────────────────────────────────────────────┐
 │  7. BEAN READY FOR USE                      │
-│  - Available in ApplicationContext         │
-│  - Can be injected into other beans        │
+│  - Available in ApplicationContext          │
+│  - Can be injected into other beans         │
 └─────────────────────────────────────────────┘
            ↓ (when ApplicationContext closes)
 ┌─────────────────────────────────────────────┐
 │  8. DESTRUCTION CALLBACKS                   │
-│  - DisposableBean.destroy()                │
-│  - @PreDestroy methods                     │
-│  - destroy-method from @Bean               │
+│  - DisposableBean.destroy()                 │
+│  - @PreDestroy methods                      │
+│  - destroy-method from @Bean                │
 └─────────────────────────────────────────────┘
 ```
 
