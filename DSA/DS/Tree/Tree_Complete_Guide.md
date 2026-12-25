@@ -23,8 +23,8 @@ A **Tree** is a hierarchical data structure with nodes connected by edges. No cy
         /|\
        / | \
       2  3  4       ← Children of 1
-     /|    |\
-    5 6    7 8      ← Leaf nodes
+     /|     |\
+    5 6     7 8      ← Leaf nodes
 
 Tree Terminology:
 - Root: Top node (1)
