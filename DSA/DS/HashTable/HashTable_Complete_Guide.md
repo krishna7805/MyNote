@@ -765,10 +765,10 @@ map.merge("key", 1, Integer::sum);
 
 | Operation | Average | Worst Case |
 |-----------|---------|------------|
-| Insert | O(1) | O(n) |
-| Search | O(1) | O(n) |
-| Delete | O(1) | O(n) |
-| Space | O(n) | O(n) |
+| Insert    |   O(1)  |   O(n)     |
+| Search    |   O(1)  |    O(n)    |
+| Delete    |   O(1)  |    O(n)    |
+| Space     |  O(n)   |    O(n)    |
 
 ---
 
