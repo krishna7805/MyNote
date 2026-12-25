@@ -24,10 +24,10 @@ Queue Operations:
 ENQUEUE (Add at rear)              DEQUEUE (Remove from front)
          ↓                                    ↑
     ┌─────────────────────────┐         ┌─────────────────────────┐
-    │  10  │  20  │  30  │  40 │         │  10  │  20  │  30  │  40 │
+    │  10  │  20  │  30  │ 40 │         │  10  │  20  │  30  │ 40 │
     └─────────────────────────┘         └─────────────────────────┘
-     ↑                       ↑            removed ↑               ↑
-   front                   rear                 front          rear
+     ↑                      ↑        removed ↑                  ↑
+   front                   rear             front              rear
 
 Like a line at ticket counter:
 - First person in line is served first
